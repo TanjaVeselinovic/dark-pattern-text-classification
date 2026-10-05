@@ -3,9 +3,20 @@ seed: 42
 paths:
   raw: data/raw/dataset.tsv
   processed: data/processed
+  predictions: predictions
+  models: models
   results: results
 
 split:
   test_size: 0.15
   val_size: 0.15
   max_positive_rate_deviation: 0.03
+
+baseline:
+  strategy: most_frequent
+
+svm:
+  ngram_ranges: [[1, 1], [1, 2], [1, 3]]
+  min_df: [1, 2, 3]
+  C: [0.01, 0.1, 0.3, 1, 3, 10]
+  top_features: 20

@@ -1,0 +1,48 @@
+{
+  "timestamp": "2026-10-05T15:11:39",
+  "config": {
+    "seed": 42,
+    "paths": {
+      "raw": "data/raw/dataset.tsv",
+      "processed": "data/processed",
+      "predictions": "predictions",
+      "results": "results"
+    },
+    "split": {
+      "test_size": 0.15,
+      "val_size": 0.15,
+      "max_positive_rate_deviation": 0.03
+    },
+    "baseline": {
+      "strategy": "most_frequent"
+    }
+  },
+  "model": "baseline",
+  "majority_class": 0,
+  "train_class_counts": {
+    "0": 826,
+    "1": 823
+  },
+  "metrics": {
+    "val": {
+      "accuracy": 0.4764705882352941,
+      "macro_f1": 0.32270916334661354,
+      "f1_positive": 0.0,
+      "f1_negative": 0.6454183266932271,
+      "precision_positive": 0.0,
+      "recall_positive": 0.0
+    },
+    "test": {
+      "accuracy": 0.5083333333333333,
+      "macro_f1": 0.3370165745856354,
+      "f1_positive": 0.0,
+      "f1_negative": 0.6740331491712708,
+      "precision_positive": 0.0,
+      "recall_positive": 0.0
+    }
+  },
+  "predictions": {
+    "val": "predictions/baseline_val.tsv",
+    "test": "predictions/baseline_test.tsv"
+  }
+}

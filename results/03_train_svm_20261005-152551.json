@@ -1,0 +1,795 @@
+{
+  "timestamp": "2026-10-05T15:25:51",
+  "config": {
+    "seed": 42,
+    "paths": {
+      "raw": "data/raw/dataset.tsv",
+      "processed": "data/processed",
+      "predictions": "predictions",
+      "models": "models",
+      "results": "results"
+    },
+    "split": {
+      "test_size": 0.15,
+      "val_size": 0.15,
+      "max_positive_rate_deviation": 0.03
+    },
+    "baseline": {
+      "strategy": "most_frequent"
+    },
+    "svm": {
+      "ngram_ranges": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "min_df": [
+        1,
+        2,
+        3
+      ],
+      "C": [
+        0.01,
+        0.1,
+        0.3,
+        1,
+        3,
+        10
+      ],
+      "top_features": 20
+    }
+  },
+  "model": "svm",
+  "best_params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 3,
+    "C": 0.3
+  },
+  "best_val_macro_f1": 0.9645833333333333,
+  "n_features": 1055,
+  "grid_size": 54,
+  "grid_seconds": 0.75,
+  "metrics": {
+    "val": {
+      "accuracy": 0.9647058823529412,
+      "macro_f1": 0.9645833333333333,
+      "f1_positive": 0.9666666666666667,
+      "f1_negative": 0.9625,
+      "precision_positive": 0.9560439560439561,
+      "recall_positive": 0.9775280898876404
+    },
+    "test": {
+      "accuracy": 0.9555555555555556,
+      "macro_f1": 0.9555212355212355,
+      "f1_positive": 0.9542857142857143,
+      "f1_negative": 0.9567567567567568,
+      "precision_positive": 0.9653179190751445,
+      "recall_positive": 0.943502824858757
+    }
+  },
+  "predictions": {
+    "val": "predictions/svm_val.tsv",
+    "test": "predictions/svm_test.tsv"
+  },
+  "model_path": "models/svm.joblib",
+  "top_features": {
+    "positive": [
+      {
+        "feature": "left",
+        "weight": 2.1332517417777743
+      },
+      {
+        "feature": "bought",
+        "weight": 1.6173383003414092
+      },
+      {
+        "feature": "people",
+        "weight": 1.5440648801197072
+      },
+      {
+        "feature": "purchased",
+        "weight": 1.513451960827499
+      },
+      {
+        "feature": "only",
+        "weight": 1.5024046123338743
+      },
+      {
+        "feature": "in",
+        "weight": 1.4556693255089168
+      },
+      {
+        "feature": "limited",
+        "weight": 1.4397149658036796
+      },
+      {
+        "feature": "hurry",
+        "weight": 1.2441444082551607
+      },
+      {
+        "feature": "1",
+        "weight": 1.180908007486446
+      },
+      {
+        "feature": "00",
+        "weight": 1.1595496393424172
+      },
+      {
+        "feature": "minutes",
+        "weight": 1.0635879301182654
+      },
+      {
+        "feature": "time",
+        "weight": 0.9988487337475713
+      },
+      {
+        "feature": "i",
+        "weight": 0.9720731903681911
+      },
+      {
+        "feature": "stock",
+        "weight": 0.9626446806163963
+      },
+      {
+        "feature": "no",
+        "weight": 0.9366478956015419
+      },
+      {
+        "feature": "add",
+        "weight": 0.9300619028248768
+      },
+      {
+        "feature": "selling",
+        "weight": 0.9032388995229182
+      },
+      {
+        "feature": "viewed",
+        "weight": 0.8999902490828644
+      },
+      {
+        "feature": "just",
+        "weight": 0.864855733216076
+      },
+      {
+        "feature": "fast",
+        "weight": 0.8558259124291318
+      }
+    ],
+    "negative": [
+      {
+        "feature": "view",
+        "weight": -0.5951862393470757
+      },
+      {
+        "feature": "of",
+        "weight": -0.5723399215052414
+      },
+      {
+        "feature": "and",
+        "weight": -0.53324579430578
+      },
+      {
+        "feature": "cookies",
+        "weight": -0.5026929439797823
+      },
+      {
+        "feature": "new",
+        "weight": -0.48581676203823415
+      },
+      {
+        "feature": "why",
+        "weight": -0.4297481290034712
+      },
+      {
+        "feature": "all",
+        "weight": -0.40953181461554417
+      },
+      {
+        "feature": "stay",
+        "weight": -0.40668530088258026
+      },
+      {
+        "feature": "very",
+        "weight": -0.39414858858942403
+      },
+      {
+        "feature": "quality",
+        "weight": -0.39325919955857447
+      },
+      {
+        "feature": "book",
+        "weight": -0.3796274746798459
+      },
+      {
+        "feature": "colors",
+        "weight": -0.37306098970296636
+      },
+      {
+        "feature": "as",
+        "weight": -0.3697678449262294
+      },
+      {
+        "feature": "in a",
+        "weight": -0.36197239798866526
+      },
+      {
+        "feature": "could",
+        "weight": -0.3594941039708639
+      },
+      {
+        "feature": "back",
+        "weight": -0.3593217026734678
+      },
+      {
+        "feature": "nra",
+        "weight": -0.3576572954254772
+      },
+      {
+        "feature": "returns",
+        "weight": -0.3526681813055176
+      },
+      {
+        "feature": "use",
+        "weight": -0.3517763620810731
+      },
+      {
+        "feature": "sign",
+        "weight": -0.341591835472367
+      }
+    ]
+  },
+  "grid": [
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "C": 0.01,
+      "val_macro_f1": 0.9117524916943521,
+      "n_features": 2993
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "C": 0.1,
+      "val_macro_f1": 0.9587321403800805,
+      "n_features": 2993
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "C": 0.3,
+      "val_macro_f1": 0.955713404944468,
+      "n_features": 2993
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "C": 1,
+      "val_macro_f1": 0.9527433197817854,
+      "n_features": 2993
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "C": 3,
+      "val_macro_f1": 0.9556795369815158,
+      "n_features": 2993
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 1,
+      "C": 10,
+      "val_macro_f1": 0.9586504048090622,
+      "n_features": 2993
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "C": 0.01,
+      "val_macro_f1": 0.9205875483351932,
+      "n_features": 1051
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "C": 0.1,
+      "val_macro_f1": 0.9587321403800805,
+      "n_features": 1051
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "C": 0.3,
+      "val_macro_f1": 0.9527433197817854,
+      "n_features": 1051
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "C": 1,
+      "val_macro_f1": 0.9498085256037305,
+      "n_features": 1051
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "C": 3,
+      "val_macro_f1": 0.9408819029072193,
+      "n_features": 1051
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 2,
+      "C": 10,
+      "val_macro_f1": 0.9378995433789954,
+      "n_features": 1051
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 3,
+      "C": 0.01,
+      "val_macro_f1": 0.9147051445081704,
+      "n_features": 653
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 3,
+      "C": 0.1,
+      "val_macro_f1": 0.9528089107880218,
+      "n_features": 653
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 3,
+      "C": 0.3,
+      "val_macro_f1": 0.9586504048090622,
+      "n_features": 653
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 3,
+      "C": 1,
+      "val_macro_f1": 0.9527433197817854,
+      "n_features": 653
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 3,
+      "C": 3,
+      "val_macro_f1": 0.9438138725809959,
+      "n_features": 653
+    },
+    {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "min_df": 3,
+      "C": 10,
+      "val_macro_f1": 0.9378995433789954,
+      "n_features": 653
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "C": 0.01,
+      "val_macro_f1": 0.9117616526523409,
+      "n_features": 9948
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "C": 0.1,
+      "val_macro_f1": 0.958707796939519,
+      "n_features": 9948
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "C": 0.3,
+      "val_macro_f1": 0.9586504048090622,
+      "n_features": 9948
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "C": 1,
+      "val_macro_f1": 0.9527055223257754,
+      "n_features": 9948
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "C": 3,
+      "val_macro_f1": 0.9556425309849967,
+      "n_features": 9948
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1,
+      "C": 10,
+      "val_macro_f1": 0.9556425309849967,
+      "n_features": 9948
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "C": 0.01,
+      "val_macro_f1": 0.9264394077074192,
+      "n_features": 1952
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "C": 0.1,
+      "val_macro_f1": 0.9557717823971694,
+      "n_features": 1952
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "C": 0.3,
+      "val_macro_f1": 0.9616449292340267,
+      "n_features": 1952
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "C": 1,
+      "val_macro_f1": 0.9645833333333333,
+      "n_features": 1952
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "C": 3,
+      "val_macro_f1": 0.9645833333333333,
+      "n_features": 1952
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "C": 10,
+      "val_macro_f1": 0.9556795369815158,
+      "n_features": 1952
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "C": 0.01,
+      "val_macro_f1": 0.9352582744772192,
+      "n_features": 1055
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "C": 0.1,
+      "val_macro_f1": 0.9557717823971694,
+      "n_features": 1055
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "C": 0.3,
+      "val_macro_f1": 0.9645833333333333,
+      "n_features": 1055
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "C": 1,
+      "val_macro_f1": 0.9557441491161847,
+      "n_features": 1055
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "C": 3,
+      "val_macro_f1": 0.9439036462629928,
+      "n_features": 1055
+    },
+    {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "C": 10,
+      "val_macro_f1": 0.9379987669222554,
+      "n_features": 1055
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 1,
+      "C": 0.01,
+      "val_macro_f1": 0.9147051445081704,
+      "n_features": 17227
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 1,
+      "C": 0.1,
+      "val_macro_f1": 0.9557441491161847,
+      "n_features": 17227
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 1,
+      "C": 0.3,
+      "val_macro_f1": 0.9527055223257754,
+      "n_features": 17227
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 1,
+      "C": 1,
+      "val_macro_f1": 0.9496826875364539,
+      "n_features": 17227
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 1,
+      "C": 3,
+      "val_macro_f1": 0.9466973244147157,
+      "n_features": 17227
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 1,
+      "C": 10,
+      "val_macro_f1": 0.9466973244147157,
+      "n_features": 17227
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 2,
+      "C": 0.01,
+      "val_macro_f1": 0.9293726630660573,
+      "n_features": 2416
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 2,
+      "C": 0.1,
+      "val_macro_f1": 0.9557717823971694,
+      "n_features": 2416
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 2,
+      "C": 0.3,
+      "val_macro_f1": 0.9646066830910164,
+      "n_features": 2416
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 2,
+      "C": 1,
+      "val_macro_f1": 0.9616182842852057,
+      "n_features": 2416
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 2,
+      "C": 3,
+      "val_macro_f1": 0.9616182842852057,
+      "n_features": 2416
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 2,
+      "C": 10,
+      "val_macro_f1": 0.9497701419123845,
+      "n_features": 2416
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 3,
+      "C": 0.01,
+      "val_macro_f1": 0.9293726630660573,
+      "n_features": 1255
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 3,
+      "C": 0.1,
+      "val_macro_f1": 0.9557717823971694,
+      "n_features": 1255
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 3,
+      "C": 0.3,
+      "val_macro_f1": 0.9645833333333333,
+      "n_features": 1255
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 3,
+      "C": 1,
+      "val_macro_f1": 0.9586805555555555,
+      "n_features": 1255
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 3,
+      "C": 3,
+      "val_macro_f1": 0.9498085256037305,
+      "n_features": 1255
+    },
+    {
+      "ngram_range": [
+        1,
+        3
+      ],
+      "min_df": 3,
+      "C": 10,
+      "val_macro_f1": 0.9379987669222554,
+      "n_features": 1255
+    }
+  ]
+}
