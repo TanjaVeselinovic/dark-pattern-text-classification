@@ -1,0 +1,68 @@
+{
+  "timestamp": "2026-10-05T14:18:40",
+  "config": {
+    "seed": 42,
+    "paths": {
+      "raw": "data/raw/dataset.tsv",
+      "processed": "data/processed",
+      "results": "results"
+    },
+    "split": {
+      "test_size": 0.15,
+      "val_size": 0.15,
+      "max_positive_rate_deviation": 0.03
+    }
+  },
+  "n_raw": 2356,
+  "n_duplicates_removed": 7,
+  "n_after_dedup": 2349,
+  "n_pages": 1248,
+  "table_3_1_classes": {
+    "0": 1171,
+    "1": 1178
+  },
+  "table_3_2_categories": {
+    "Scarcity": 418,
+    "Social Proof": 312,
+    "Urgency": 210,
+    "Misdirection": 195,
+    "Obstruction": 27,
+    "Sneaking": 12,
+    "Forced Action": 4
+  },
+  "table_3_3_splits": {
+    "train": {
+      "n": 1649,
+      "n_pages": 872,
+      "positive_rate": 0.4990903577926016
+    },
+    "val": {
+      "n": 340,
+      "n_pages": 188,
+      "positive_rate": 0.5235294117647059
+    },
+    "test": {
+      "n": 360,
+      "n_pages": 188,
+      "positive_rate": 0.49166666666666664
+    }
+  },
+  "word_length": {
+    "median": 5.0,
+    "mean": 7.439761600681141,
+    "p95": 19.59999999999991,
+    "max": 143
+  },
+  "seed_used": 42,
+  "split_attempts": [
+    {
+      "seed": 42,
+      "rates": {
+        "train": 0.4990903577926016,
+        "val": 0.5235294117647059,
+        "test": 0.49166666666666664
+      },
+      "max_deviation": 0.022039416021836566
+    }
+  ]
+}
