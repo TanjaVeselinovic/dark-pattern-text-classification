@@ -1,0 +1,190 @@
+{
+  "timestamp": "2026-10-20T22:39:42",
+  "config": {
+    "seed": 42,
+    "paths": {
+      "raw": "data/raw/dataset.tsv",
+      "processed": "data/processed",
+      "predictions": "predictions",
+      "models": "models",
+      "results": "results"
+    },
+    "split": {
+      "test_size": 0.15,
+      "val_size": 0.15,
+      "max_positive_rate_deviation": 0.03
+    },
+    "baseline": {
+      "strategy": "most_frequent"
+    },
+    "svm": {
+      "ngram_ranges": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "min_df": [
+        1,
+        2,
+        3
+      ],
+      "C": [
+        0.01,
+        0.1,
+        0.3,
+        1,
+        3,
+        10
+      ],
+      "top_features": 20
+    },
+    "xlmr": {
+      "model_name": "xlm-roberta-base",
+      "length_coverage": 0.99,
+      "length_multiple": 8,
+      "batch_size": 32,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "max_epochs": 10,
+      "patience": 3
+    },
+    "evaluation": {
+      "models": [
+        "baseline",
+        "svm",
+        "xlmr"
+      ],
+      "comparison": [
+        "svm",
+        "xlmr"
+      ],
+      "bootstrap_samples": 10000,
+      "confidence": 0.95,
+      "min_macro_f1": 0.85
+    }
+  },
+  "metrics": {
+    "val": {
+      "baseline": {
+        "accuracy": 0.4764705882352941,
+        "macro_f1": 0.32270916334661354,
+        "f1_positive": 0.0,
+        "f1_negative": 0.6454183266932271,
+        "precision_positive": 0.0,
+        "recall_positive": 0.0
+      },
+      "svm": {
+        "accuracy": 0.9647058823529412,
+        "macro_f1": 0.9645833333333333,
+        "f1_positive": 0.9666666666666667,
+        "f1_negative": 0.9625,
+        "precision_positive": 0.9560439560439561,
+        "recall_positive": 0.9775280898876404
+      },
+      "xlmr": {
+        "accuracy": 0.9705882352941176,
+        "macro_f1": 0.9705229574143432,
+        "f1_positive": 0.9719101123595506,
+        "f1_negative": 0.9691358024691358,
+        "precision_positive": 0.9719101123595506,
+        "recall_positive": 0.9719101123595506
+      }
+    },
+    "test": {
+      "baseline": {
+        "accuracy": 0.5083333333333333,
+        "macro_f1": 0.3370165745856354,
+        "f1_positive": 0.0,
+        "f1_negative": 0.6740331491712708,
+        "precision_positive": 0.0,
+        "recall_positive": 0.0
+      },
+      "svm": {
+        "accuracy": 0.9555555555555556,
+        "macro_f1": 0.9555212355212355,
+        "f1_positive": 0.9542857142857143,
+        "f1_negative": 0.9567567567567568,
+        "precision_positive": 0.9653179190751445,
+        "recall_positive": 0.943502824858757
+      },
+      "xlmr": {
+        "accuracy": 0.9611111111111111,
+        "macro_f1": 0.9611099107997161,
+        "f1_positive": 0.9608938547486033,
+        "f1_negative": 0.9613259668508287,
+        "precision_positive": 0.9502762430939227,
+        "recall_positive": 0.9717514124293786
+      }
+    }
+  },
+  "bootstrap": {
+    "baseline": {
+      "macro_f1": 0.3370165745856354,
+      "ci95": [
+        0.31297709923664124,
+        0.3582887700534759
+      ]
+    },
+    "svm": {
+      "macro_f1": 0.9555212355212355,
+      "ci95": [
+        0.9331662489557226,
+        0.9749905442644209
+      ]
+    },
+    "xlmr": {
+      "macro_f1": 0.9611099107997161,
+      "ci95": [
+        0.9388719088635733,
+        0.9805120987386997
+      ]
+    }
+  },
+  "h1": {
+    "baseline": {
+      "threshold": 0.85,
+      "supported": false
+    },
+    "svm": {
+      "threshold": 0.85,
+      "supported": true
+    },
+    "xlmr": {
+      "threshold": 0.85,
+      "supported": true
+    }
+  },
+  "h2": {
+    "models": [
+      "svm",
+      "xlmr"
+    ],
+    "difference": 0.005588675278480615,
+    "ci95": [
+      -0.016735692842328072,
+      0.030435068060820473
+    ],
+    "share_b_not_better": 0.3052,
+    "agreement": {
+      "both_right": 336,
+      "only_a_right": 8,
+      "only_b_right": 10,
+      "both_wrong": 6
+    },
+    "supported": false
+  },
+  "errors": {
+    "path": "results/05_errors_test.tsv",
+    "count": 24
+  }
+}

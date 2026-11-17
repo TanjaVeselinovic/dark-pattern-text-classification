@@ -6,6 +6,7 @@ paths:
   predictions: predictions
   models: models
   results: results
+  figures: results/figures
 
 split:
   test_size: 0.15
@@ -20,3 +21,23 @@ svm:
   min_df: [1, 2, 3]
   C: [0.01, 0.1, 0.3, 1, 3, 10]
   top_features: 20
+xlmr:
+  model_name: xlm-roberta-base
+  length_coverage: 0.99
+  length_multiple: 8
+  batch_size: 32
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  max_epochs: 10
+  patience: 3
+
+evaluation:
+  models: [baseline, svm, xlmr]
+  comparison: [svm, xlmr]
+  bootstrap_samples: 10000
+  confidence: 0.95
+  min_macro_f1: 0.85
+
+figures:
+  length_axis_max: 60

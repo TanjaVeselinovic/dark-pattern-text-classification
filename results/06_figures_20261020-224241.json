@@ -1,0 +1,100 @@
+{
+  "timestamp": "2026-10-20T22:42:41",
+  "config": {
+    "seed": 42,
+    "paths": {
+      "raw": "data/raw/dataset.tsv",
+      "processed": "data/processed",
+      "predictions": "predictions",
+      "models": "models",
+      "results": "results",
+      "figures": "results/figures"
+    },
+    "split": {
+      "test_size": 0.15,
+      "val_size": 0.15,
+      "max_positive_rate_deviation": 0.03
+    },
+    "baseline": {
+      "strategy": "most_frequent"
+    },
+    "svm": {
+      "ngram_ranges": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "min_df": [
+        1,
+        2,
+        3
+      ],
+      "C": [
+        0.01,
+        0.1,
+        0.3,
+        1,
+        3,
+        10
+      ],
+      "top_features": 20
+    },
+    "xlmr": {
+      "model_name": "xlm-roberta-base",
+      "length_coverage": 0.99,
+      "length_multiple": 8,
+      "batch_size": 32,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "max_epochs": 10,
+      "patience": 3
+    },
+    "evaluation": {
+      "models": [
+        "baseline",
+        "svm",
+        "xlmr"
+      ],
+      "comparison": [
+        "svm",
+        "xlmr"
+      ],
+      "bootstrap_samples": 10000,
+      "confidence": 0.95,
+      "min_macro_f1": 0.85
+    },
+    "figures": {
+      "length_axis_max": 60
+    }
+  },
+  "source_report": "results/04_train_xlmr_20261020-223904.json",
+  "figures": {
+    "slika_3_1": "results/figures/slika-3-1.png",
+    "slika_4_1": "results/figures/slika-4-1.png"
+  },
+  "lengths_all_examples": {
+    "words": {
+      "median": 5.0,
+      "mean": 7.44,
+      "p95": 19.6,
+      "max": 143
+    },
+    "tokens": {
+      "median": 9.0,
+      "mean": 13.43,
+      "p95": 33.0,
+      "max": 237
+    },
+    "n": 2349
+  }
+}

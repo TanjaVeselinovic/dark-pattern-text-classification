@@ -1,0 +1,196 @@
+{
+  "timestamp": "2026-10-20T22:39:04",
+  "config": {
+    "seed": 42,
+    "paths": {
+      "raw": "data/raw/dataset.tsv",
+      "processed": "data/processed",
+      "predictions": "predictions",
+      "models": "models",
+      "results": "results"
+    },
+    "split": {
+      "test_size": 0.15,
+      "val_size": 0.15,
+      "max_positive_rate_deviation": 0.03
+    },
+    "baseline": {
+      "strategy": "most_frequent"
+    },
+    "svm": {
+      "ngram_ranges": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "min_df": [
+        1,
+        2,
+        3
+      ],
+      "C": [
+        0.01,
+        0.1,
+        0.3,
+        1,
+        3,
+        10
+      ],
+      "top_features": 20
+    },
+    "xlmr": {
+      "model_name": "xlm-roberta-base",
+      "length_coverage": 0.99,
+      "length_multiple": 8,
+      "batch_size": 32,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "max_epochs": 10,
+      "patience": 3
+    },
+    "evaluation": {
+      "models": [
+        "baseline",
+        "svm",
+        "xlmr"
+      ],
+      "comparison": [
+        "svm",
+        "xlmr"
+      ],
+      "bootstrap_samples": 10000,
+      "confidence": 0.95,
+      "min_macro_f1": 0.85
+    }
+  },
+  "model": "xlmr",
+  "device": "mps",
+  "max_length": 72,
+  "token_lengths": {
+    "train": {
+      "median": 9.0,
+      "mean": 13.0,
+      "p95": 30.0,
+      "p99": 66.07999999999993,
+      "max": 237,
+      "truncated": 16,
+      "truncated_share": 0.0097
+    },
+    "val": {
+      "median": 9.0,
+      "mean": 14.51,
+      "p95": 38.30000000000007,
+      "p99": 112.61000000000001,
+      "max": 189,
+      "truncated": 7,
+      "truncated_share": 0.0206
+    },
+    "test": {
+      "median": 10.0,
+      "mean": 14.4,
+      "p95": 39.0,
+      "p99": 86.89000000000073,
+      "max": 174,
+      "truncated": 5,
+      "truncated_share": 0.0139
+    }
+  },
+  "best_epoch": 7,
+  "epochs_run": 10,
+  "total_seconds": 152.3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6726,
+      "val_macro_f1": 0.8909,
+      "seconds": 15.2
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2585,
+      "val_macro_f1": 0.9468,
+      "seconds": 15.1
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1097,
+      "val_macro_f1": 0.9319,
+      "seconds": 15.1
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0789,
+      "val_macro_f1": 0.9616,
+      "seconds": 15.2
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.035,
+      "val_macro_f1": 0.9676,
+      "seconds": 15.1
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0352,
+      "val_macro_f1": 0.9646,
+      "seconds": 15.1
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.02,
+      "val_macro_f1": 0.9705,
+      "seconds": 15.2
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0192,
+      "val_macro_f1": 0.9646,
+      "seconds": 15.1
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.0119,
+      "val_macro_f1": 0.9646,
+      "seconds": 15.1
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0102,
+      "val_macro_f1": 0.9646,
+      "seconds": 15.1
+    }
+  ],
+  "model_dir": "models/xlmr",
+  "metrics": {
+    "val": {
+      "accuracy": 0.9705882352941176,
+      "macro_f1": 0.9705229574143432,
+      "f1_positive": 0.9719101123595506,
+      "f1_negative": 0.9691358024691358,
+      "precision_positive": 0.9719101123595506,
+      "recall_positive": 0.9719101123595506
+    },
+    "test": {
+      "accuracy": 0.9611111111111111,
+      "macro_f1": 0.9611099107997161,
+      "f1_positive": 0.9608938547486033,
+      "f1_negative": 0.9613259668508287,
+      "precision_positive": 0.9502762430939227,
+      "recall_positive": 0.9717514124293786
+    }
+  },
+  "predictions": {
+    "val": "predictions/xlmr_val.tsv",
+    "test": "predictions/xlmr_test.tsv"
+  }
+}
