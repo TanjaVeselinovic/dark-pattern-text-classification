@@ -41,3 +41,10 @@ evaluation:
 
 figures:
   length_axis_max: 60
+
+pilot:
+  path: data/pilot/pilot.tsv
+  columns: [site, page_type, text, label, pattern_type, label_2]
+  min_items: 150
+  min_sites: 20
+  min_double_annotated: 50

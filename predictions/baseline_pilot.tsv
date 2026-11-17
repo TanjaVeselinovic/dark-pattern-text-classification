@@ -1,0 +1,7 @@
+site	page_type	text	label	pattern_type	pred	score
+primer.rs	proizvod	Još samo 2 komada na stanju!	1	Scarcity	0	0.0
+primer.rs	proizvod	Dodaj u korpu	0		0	0.0
+primer2.rs	korpa	Nastavi kupovinu	0		0	0.0
+primer2.rs	proizvod	Kupilo 25 ljudi danas	1	Social Proof	0	0.0
+primer3.rs	korpa	Понуда истиче за 10:00 минута	1	Urgency	0	0.0
+primer3.rs	pocetna	O nama	0		0	0.0
