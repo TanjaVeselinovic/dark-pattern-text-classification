@@ -46,7 +46,7 @@ Scripts run in order and communicate only through files. All hyperparameters liv
 | 4 | `scripts/04_train_xlmr.py` | processed splits | fine-tuned XLM-RoBERTa, training history, predictions |
 | 5 | `scripts/05_evaluate.py` | `predictions/`, processed splits | metrics, bootstrap intervals, hypothesis checks, recall by category, repeated formulations, error table |
 | 6 | `scripts/06_figures.py` | processed splits, training report | figures for the thesis |
-| 7 | `scripts/07_pilot.py` | saved models, `data/pilot/pilot.tsv` | pilot predictions, metrics, errors, inter-annotator agreement |
+| 7 | `scripts/07_pilot.py` | saved models, pilot samples listed under `pilot.samples` | per-sample predictions, metrics, errors, agreement between the two annotation passes |
 | 8 | `scripts/08_seed_stability.py` | processed splits, predictions of the primary run | predictions and metrics of additional XLM-RoBERTa runs with other seeds |
 
 Shared helpers are in `scripts/common.py`.
