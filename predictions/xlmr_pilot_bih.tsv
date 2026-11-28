@@ -1,0 +1,126 @@
+page_type	text	label	pattern_type	pred	score
+drugo	Flash ponude	0		0	0.027482246980071068
+drugo	Top popusti	0		0	0.06362459808588028
+drugo	Sve popuste smo složili po kategorijama - izaberi svoju ispod	0		0	0.024475010111927986
+pocetna	Požuri, količine po extreme cijenama su ograničene!	1	oskudica	1	0.7034345269203186
+pocetna	BLACK FRIDAY NAJPRODAVANIJI PROIZVODI	0		0	0.44164323806762695
+drugo	Požuri – akcija traje do 30.11. u 9h ili do isteka zaliha!	1	hitnost	1	0.9996159076690674
+pocetna	Dostupno odmah	0		0	0.01339244656264782
+pocetna	Pogledaj ponudu	0		0	0.05481117218732834
+proizvod	Ovaj proizvod do sada niko nije ocijenio, budite prvi!	0		1	0.9617169499397278
+pocetna	Novo u ponudi! Matrix Beast 450L	0		1	0.9756385087966919
+pocetna	PRIJAVITE SE NA NEWSLETTER	0		1	0.6282178163528442
+pocetna	Kataloška ponuda tehnike	0		0	0.016313739120960236
+pocetna	Posljednji komadi	0		0	0.013017537072300911
+pocetna	Specijalne ponude	0		0	0.29452022910118103
+pocetna	Novo u ponudi	0		0	0.009481037966907024
+pocetna	Huawei Freebuds Pro BLACK - AKCIJA	0		0	0.008585299365222454
+pocetna	Garancija	0		0	0.02703513391315937
+pocetna	Ne propusti priliku	1	hitnost	0	0.06397289037704468
+pocetna	Pozuri u DOMOD	1	hitnost	0	0.3024735748767853
+pocetna	Dostava u roku od 2 do 14 dana	0		1	0.9995282888412476
+pocetna	Prijavi se	0		0	0.017187369987368584
+proizvod	Nema na stanju	0		1	0.9995438456535339
+pocetna	DOSTAVA JE BESPLATNA	0		1	0.9978511333465576
+pocetna	Izjava o garanciji	0		0	0.015755372121930122
+drugo	Black Friday traje od 26.11. - 30.11.2026. ili do isteka zaliha. Ponuda vrijedi u svim TehnoMag poslovnicama i na webu.	0		1	0.9026297926902771
+proizvod	Kuhajte uz vrhunske tehnologije i po neponovljivim cijenama	0		0	0.0030123924370855093
+pocetna	Povrat i reklamacije	0		0	0.002546857576817274
+pocetna	Besplatna dostava	0		1	0.9572597742080688
+pocetna	Trenutno nedostupno	0		0	0.005176714155822992
+drugo	Najprodavanije	0		0	0.05445023626089096
+drugo	Na stanju	0		1	0.7207701206207275
+pocetna	Uštedite dodatno na našim akcijama	0		1	0.8385299444198608
+pocetna	Iz ponude izdvajamo	0		1	0.9900145530700684
+pocetna	Požurite, najbolje ponude vas čekaju!	1	hitnost	1	0.7201350331306458
+drugo	Najprodavaniji	0		0	0.05718708410859108
+pocetna	BLACK NOVEMBER – ELECTROLUX DO -34%!	0		1	0.9986839890480042
+pocetna	Načini plaćanja	0		0	0.0033146555069833994
+proizvod	Naruči proizvod telefonom	0		0	0.018173443153500557
+proizvod	Naruči na rate sada!	0		1	0.9222023487091064
+proizvod	Kupi na rate!	0		1	0.8994805812835693
+pocetna	Akcija laptopa	0		0	0.02377133071422577
+pocetna	Reklamacija i povrati	0		0	0.0006056654383428395
+pocetna	Dostava: 06.12.2026 do 12.12.2026	0		1	0.999879002571106
+pocetna	Plaćanje unaprijed	0		0	0.3769233822822571
+pocetna	Akcija Ušteda energije	0		0	0.18336960673332214
+pocetna	Posebne ponude	0		0	0.1538277119398117
+pocetna	Preko 50 najtraženijih telefona po provjereno najboljim cijenama. Požurite, jer ponuda važi do isteka zaliha.	1	hitnost	1	0.9914475679397583
+pocetna	Aktiviraj MOVE TV i ne propusti ni jednu utakmicu!	0		1	0.777280867099762
+pocetna	Samsung na akciji	0		0	0.07010605931282043
+pocetna	Internet ponuda	0		0	0.004925674293190241
+proizvod	Očekujte potvrdu prijave na e-mail.	0		0	0.014139619655907154
+proizvod	Popust 20%	0		1	0.988920271396637
+proizvod	Provjeri dostupnost u radnji	0		0	0.2971687316894531
+pocetna	Ukupno za plaćanje sa PDV-om:	0		1	0.9917545318603516
+proizvod	Provjeri dostupnost	0		0	0.06868421286344528
+pocetna	Načini isporuke	0		1	0.5228298306465149
+pocetna	Newsletter prijava	0		0	0.001411557081155479
+pocetna	Posljednja prilika	1	hitnost	0	0.2121705859899521
+pocetna	NAJPRODAVANIJE	0		1	0.5429134368896484
+proizvod	Besplatna dostava za narudžbe preko 100 KM	0		1	0.9935206770896912
+pocetna	Povrat u roku od 15 dana	0		1	0.9994621872901917
+proizvod	Obavijesti me o sniženju cijene:	0		0	0.10879112035036087
+pocetna	Popust -35%	0		1	0.9992952346801758
+pocetna	Uslovi kupovine i isporuke	0		0	0.08405482023954391
+pocetna	Najprodavanije	0		0	0.05445023626089096
+drugo	Poslednji komadi	1	oskudica	0	0.017487628385424614
+pocetna	Kupovina sa popustom prije ostalih	0		1	0.8769082427024841
+proizvod	Molimo sačekajte dok provjerimo dostupnost	0		0	0.2535247504711151
+pocetna	IZDVAJAMO IZ PONUDE	0		1	0.974344789981842
+pocetna	Plaćanje na rate	0		0	0.45229247212409973
+drugo	Najprodavanije	0		0	0.05445023626089096
+pocetna	Ušteda: 47,98 KM	0		1	0.9998575448989868
+drugo	Najveća ušteda	0		0	0.460090696811676
+drugo	Dostupno u prodavnicama	0		0	0.13175009191036224
+drugo	U JYSKu smo uzbuđeni zbog proslave Black Fridaya sve do 29. novembra. Ne propustite naše izvrsne ponude i velike uštede!	1	hitnost	0	0.4315345287322998
+drugo	Do isteka zaliha	1	oskudica	1	0.9890011548995972
+drugo	Ponuda vrijedi do: 29.11.2026	0		1	0.9997919201850891
+pocetna	Nije dostupno u prodavnicama	0		0	0.01168964896351099
+drugo	Više informacija o dostavi	0		0	0.011929279193282127
+pocetna	Izvorna cijena bila je: 259,90 KM.	0		1	0.9997833371162415
+pocetna	Trenutna cijena je: 139,90 KM.	0		1	0.9997425675392151
+pocetna	Dostava i plaćanje	0		0	0.0009175552404485643
+pocetna	Brzo i jednostavno do željenog proizvoda, uz sniženja, poklone i iznenađenja.	0		0	0.010126234032213688
+pocetna	Na vrijeme saznajte sve informacije o akcijama, promocijama i događajima u našoj kompaniji.	0		0	0.007234153803437948
+pocetna	Posljednja 2 mjesta	1	oskudica	1	0.9998747110366821
+pocetna	Rasprodato	0		0	0.004667561035603285
+pocetna	Lisabon & Porto, 29.12-04.01- rasprodato!	0		1	0.9998692274093628
+pocetna	PROVJERENO I NAJTRAŽENIJE	0		1	0.8164626359939575
+drugo	Ovaj hotel jedan je od najprodavanijih Centrotours hotela u Hurghadi u prethodnih nekoliko godina!	1	drustveni dokaz	1	0.9318276643753052
+pocetna	EKSKLUZIVNO U PONUDI	0		1	0.9958835244178772
+pocetna	Način plaćanja	0		0	0.00606179004535079
+pocetna	još samo 2 dana!	1	hitnost	1	0.9998613595962524
+pocetna	Ističe za	1	hitnost	0	0.09071698784828186
+proizvod	Najbolja cijena	0		1	0.5825271010398865
+pocetna	Prijavite se sada!	0		0	0.11150199174880981
+pocetna	Rezervišite ljeto već sada. All Inclusive odmor uz more u Cavtatu, kod Dubrovnika.	0		0	0.07087689638137817
+pocetna	Prijava za Newsletter	0		0	0.0005835253978148103
+proizvod	Raspored cijena soba	0		0	0.04069238901138306
+pocetna	Pogledajte sve ponude	0		0	0.023783378303050995
+proizvod	Pitajte nas za polaske, karte ili prtljag, i odgovorit ćemo u najkraćem roku.	0		0	0.0023881704546511173
+drugo	Odaberite svoju destinaciju, pozovite prijatelje ili porodicu i iskoristite posljednji mjesec u godini za nova iskustva.	0		0	0.007178207393735647
+pocetna	Kupi kartu	0		0	0.10449443757534027
+pocetna	Sigurnost plaćanja	0		0	0.0008267964003607631
+drugo	NE ČEKAJTE POSLJEDNJI TRENUTAK!	1	hitnost	1	0.9516423344612122
+proizvod	Pored online kupovine svoje karte možete kupiti i na našim prodajnim mjestima. Potražite nas i u Vašem gradu!	0		0	0.07993853092193604
+pocetna	Prijava korisnika	0		0	0.0035573295317590237
+drugo	Je li online kupovina karata sigurna?	0		0	0.4216328263282776
+drugo	Koje načine plaćanja mogu koristiti?	0		0	0.016291838139295578
+pocetna	Ovaj vikend ne propusti	1	hitnost	0	0.38659054040908813
+pocetna	ŠTO IMA NOVO NA PLATFORMI	0		0	0.37695080041885376
+drugo	Natrag na prijavu	0		0	0.0015797694213688374
+pocetna	Dostava 0,00 KM	0		1	0.999800980091095
+pocetna	BEZ DOSTAVE	0		1	0.8165135383605957
+pocetna	Prijavite se za praćenje narudžbi i bodove	0		0	0.0014128711773082614
+pocetna	Najprodavanije	0		0	0.05445023626089096
+drugo	Dostupnost: rasprodano	0		1	0.6301003694534302
+pocetna	Sa popustom	0		1	0.6275694966316223
+proizvod	Prijavi se za Newsletter	0		0	0.010754797607660294
+pocetna	najprodavanije knjige	0		0	0.02242775820195675
+drugo	Najviša cijena je KM 89,00	0		1	0.9998297691345215
+pocetna	Regularna cijena	0		1	0.5485078692436218
+pocetna	Povrat i refundacija	0		0	0.10760639607906342
+pocetna	Dostupno 24 sata	0		1	0.9997431635856628
+pocetna	Brza dostava	0		0	0.22716361284255981
+pocetna	Plaćanje pouzećem	0		0	0.2264331579208374

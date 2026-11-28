@@ -1,0 +1,541 @@
+{
+  "timestamp": "2026-11-28T23:20:57",
+  "config": {
+    "seed": 42,
+    "paths": {
+      "raw": "data/raw/dataset.tsv",
+      "processed": "data/processed",
+      "predictions": "predictions",
+      "models": "models",
+      "results": "results",
+      "figures": "results/figures"
+    },
+    "split": {
+      "test_size": 0.15,
+      "val_size": 0.15,
+      "max_positive_rate_deviation": 0.03
+    },
+    "baseline": {
+      "strategy": "most_frequent"
+    },
+    "svm": {
+      "ngram_ranges": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "min_df": [
+        1,
+        2,
+        3
+      ],
+      "C": [
+        0.01,
+        0.1,
+        0.3,
+        1,
+        3,
+        10
+      ],
+      "top_features": 20
+    },
+    "xlmr": {
+      "model_name": "xlm-roberta-base",
+      "length_coverage": 0.99,
+      "length_multiple": 8,
+      "batch_size": 32,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "max_epochs": 10,
+      "patience": 3
+    },
+    "stability": {
+      "seeds": [
+        43,
+        44,
+        45,
+        46
+      ]
+    },
+    "evaluation": {
+      "models": [
+        "baseline",
+        "svm",
+        "xlmr"
+      ],
+      "comparison": [
+        "svm",
+        "xlmr"
+      ],
+      "bootstrap_samples": 10000,
+      "confidence": 0.95,
+      "min_macro_f1": 0.85
+    },
+    "figures": {
+      "length_axis_max": 60
+    },
+    "pilot": {
+      "samples": {
+        "srbija": "data/pilot/pilot.tsv",
+        "bih": "data/pilot/pilot-bih.tsv"
+      },
+      "columns": [
+        "site",
+        "page_type",
+        "text",
+        "label",
+        "pattern_type",
+        "label_reference",
+        "label_author"
+      ],
+      "agreement": [
+        "label_reference",
+        "label_author"
+      ],
+      "min_items": 150,
+      "min_sites": 20,
+      "min_double_annotated": 50
+    }
+  },
+  "srbija": {
+    "path": "data/pilot/pilot.tsv",
+    "sample": {
+      "items": 300,
+      "sites": 44,
+      "positive": 48,
+      "negative": 252,
+      "positive_rate": 0.16,
+      "double_annotated": 300,
+      "items_per_site_max": 15,
+      "page_types": {
+        "pocetna": 155,
+        "proizvod": 118,
+        "drugo": 27
+      },
+      "pattern_types": {
+        "hitnost": 25,
+        "drustveni dokaz": 12,
+        "oskudica": 11
+      },
+      "below_target": {}
+    },
+    "xlmr_max_length": 72,
+    "metrics": {
+      "baseline": {
+        "accuracy": 0.84,
+        "macro_f1": 0.45652173913043476,
+        "f1_positive": 0.0,
+        "f1_negative": 0.9130434782608695,
+        "precision_positive": 0.0,
+        "recall_positive": 0.0,
+        "macro_f1_ci95": [
+          0.44341372912801486,
+          0.46808510638297873
+        ],
+        "confusion": {
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 48,
+          "true_negative": 252
+        }
+      },
+      "svm": {
+        "accuracy": 0.6933333333333334,
+        "macro_f1": 0.5018410223088585,
+        "f1_positive": 0.19298245614035087,
+        "f1_negative": 0.8106995884773662,
+        "precision_positive": 0.16666666666666666,
+        "recall_positive": 0.22916666666666666,
+        "macro_f1_ci95": [
+          0.4464175876505486,
+          0.5584588398959657
+        ],
+        "confusion": {
+          "true_positive": 11,
+          "false_positive": 55,
+          "false_negative": 37,
+          "true_negative": 197
+        }
+      },
+      "xlmr": {
+        "accuracy": 0.5933333333333334,
+        "macro_f1": 0.5189021504810979,
+        "f1_positive": 0.32967032967032966,
+        "f1_negative": 0.7081339712918661,
+        "precision_positive": 0.22388059701492538,
+        "recall_positive": 0.625,
+        "macro_f1_ci95": [
+          0.4619996234060075,
+          0.576379974326059
+        ],
+        "confusion": {
+          "true_positive": 30,
+          "false_positive": 104,
+          "false_negative": 18,
+          "true_negative": 148
+        }
+      }
+    },
+    "predictions": {
+      "baseline": "predictions/baseline_pilot.tsv",
+      "svm": "predictions/svm_pilot.tsv",
+      "xlmr": "predictions/xlmr_pilot.tsv"
+    },
+    "comparison": {
+      "a": "svm",
+      "b": "xlmr",
+      "difference": 0.01706112817223937,
+      "ci95": [
+        -0.0564706149604949,
+        0.09092751313713854
+      ],
+      "both_right": 133,
+      "only_a_right": 75,
+      "only_b_right": 45,
+      "both_wrong": 47
+    },
+    "found_by_pattern": {
+      "drustveni dokaz": {
+        "items": 12,
+        "baseline": 0,
+        "svm": 2,
+        "xlmr": 4
+      },
+      "hitnost": {
+        "items": 25,
+        "baseline": 0,
+        "svm": 5,
+        "xlmr": 17
+      },
+      "oskudica": {
+        "items": 11,
+        "baseline": 0,
+        "svm": 4,
+        "xlmr": 9
+      }
+    },
+    "flagged_by_digits": {
+      "negative_with_digit": {
+        "items": 60,
+        "baseline": 0,
+        "svm": 29,
+        "xlmr": 57
+      },
+      "negative_without_digit": {
+        "items": 192,
+        "baseline": 0,
+        "svm": 26,
+        "xlmr": 47
+      },
+      "positive_with_digit": {
+        "items": 11,
+        "baseline": 0,
+        "svm": 7,
+        "xlmr": 11
+      },
+      "positive_without_digit": {
+        "items": 37,
+        "baseline": 0,
+        "svm": 4,
+        "xlmr": 19
+      }
+    },
+    "errors": {
+      "items": 167,
+      "path": "results/07_pilot_errors.tsv"
+    },
+    "annotator_agreement": {
+      "columns": [
+        "label_reference",
+        "label_author"
+      ],
+      "items": 300,
+      "positive": {
+        "label_reference": 45,
+        "label_author": 114
+      },
+      "agreed": 213,
+      "both_positive": 36,
+      "both_negative": 177,
+      "only_first_positive": 9,
+      "only_second_positive": 78,
+      "raw_agreement": 0.71,
+      "cohen_kappa": 0.3029,
+      "final_follows": {
+        "label_reference": 84,
+        "label_author": 3
+      },
+      "disagreements": "results/07_pilot_disagreements.tsv"
+    },
+    "metrics_by_annotation_pass": {
+      "label_reference": {
+        "items": 300,
+        "positive": 45,
+        "svm": {
+          "accuracy": 0.7033333333333334,
+          "macro_f1": 0.508097054109324,
+          "f1_positive": 0.1981981981981982,
+          "f1_negative": 0.8179959100204499,
+          "precision_positive": 0.16666666666666666,
+          "recall_positive": 0.24444444444444444
+        },
+        "xlmr": {
+          "accuracy": 0.5833333333333334,
+          "macro_f1": 0.5023819318196898,
+          "f1_positive": 0.3016759776536313,
+          "f1_negative": 0.7030878859857482,
+          "precision_positive": 0.20149253731343283,
+          "recall_positive": 0.6
+        }
+      },
+      "label_author": {
+        "items": 300,
+        "positive": 114,
+        "svm": {
+          "accuracy": 0.58,
+          "macro_f1": 0.5,
+          "f1_positive": 0.3,
+          "f1_negative": 0.7,
+          "precision_positive": 0.4090909090909091,
+          "recall_positive": 0.23684210526315788
+        },
+        "xlmr": {
+          "accuracy": 0.6533333333333333,
+          "macro_f1": 0.6425953079178885,
+          "f1_positive": 0.5806451612903226,
+          "f1_negative": 0.7045454545454546,
+          "precision_positive": 0.5373134328358209,
+          "recall_positive": 0.631578947368421
+        }
+      }
+    }
+  },
+  "bih": {
+    "path": "data/pilot/pilot-bih.tsv",
+    "sample": {
+      "items": 125,
+      "sites": 35,
+      "positive": 16,
+      "negative": 109,
+      "positive_rate": 0.128,
+      "double_annotated": 124,
+      "items_per_site_max": 7,
+      "page_types": {
+        "pocetna": 83,
+        "drugo": 24,
+        "proizvod": 18
+      },
+      "pattern_types": {
+        "hitnost": 11,
+        "oskudica": 4,
+        "drustveni dokaz": 1
+      },
+      "below_target": {
+        "items": {
+          "have": 125,
+          "need": 150
+        }
+      }
+    },
+    "xlmr_max_length": 72,
+    "metrics": {
+      "baseline": {
+        "accuracy": 0.872,
+        "macro_f1": 0.4658119658119658,
+        "f1_positive": 0.0,
+        "f1_negative": 0.9316239316239316,
+        "precision_positive": 0.0,
+        "recall_positive": 0.0,
+        "macro_f1_ci95": [
+          0.4469026548672566,
+          0.48132780082987553
+        ],
+        "confusion": {
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 16,
+          "true_negative": 109
+        }
+      },
+      "svm": {
+        "accuracy": 0.752,
+        "macro_f1": 0.4850498338870432,
+        "f1_positive": 0.11428571428571428,
+        "f1_negative": 0.8558139534883721,
+        "precision_positive": 0.10526315789473684,
+        "recall_positive": 0.125,
+        "macro_f1_ci95": [
+          0.4158878504672897,
+          0.5717548534449943
+        ],
+        "confusion": {
+          "true_positive": 2,
+          "false_positive": 17,
+          "false_negative": 14,
+          "true_negative": 92
+        }
+      },
+      "xlmr": {
+        "accuracy": 0.624,
+        "macro_f1": 0.5114345114345115,
+        "f1_positive": 0.27692307692307694,
+        "f1_negative": 0.745945945945946,
+        "precision_positive": 0.1836734693877551,
+        "recall_positive": 0.5625,
+        "macro_f1_ci95": [
+          0.4223013866642838,
+          0.6
+        ],
+        "confusion": {
+          "true_positive": 9,
+          "false_positive": 40,
+          "false_negative": 7,
+          "true_negative": 69
+        }
+      }
+    },
+    "predictions": {
+      "baseline": "predictions/baseline_pilot_bih.tsv",
+      "svm": "predictions/svm_pilot_bih.tsv",
+      "xlmr": "predictions/xlmr_pilot_bih.tsv"
+    },
+    "comparison": {
+      "a": "svm",
+      "b": "xlmr",
+      "difference": 0.02638467754746826,
+      "ci95": [
+        -0.07975968380187569,
+        0.13150953046960642
+      ],
+      "both_right": 60,
+      "only_a_right": 34,
+      "only_b_right": 18,
+      "both_wrong": 13
+    },
+    "found_by_pattern": {
+      "drustveni dokaz": {
+        "items": 1,
+        "baseline": 0,
+        "svm": 0,
+        "xlmr": 1
+      },
+      "hitnost": {
+        "items": 11,
+        "baseline": 0,
+        "svm": 1,
+        "xlmr": 5
+      },
+      "oskudica": {
+        "items": 4,
+        "baseline": 0,
+        "svm": 1,
+        "xlmr": 3
+      }
+    },
+    "flagged_by_digits": {
+      "negative_with_digit": {
+        "items": 17,
+        "baseline": 0,
+        "svm": 4,
+        "xlmr": 17
+      },
+      "negative_without_digit": {
+        "items": 92,
+        "baseline": 0,
+        "svm": 13,
+        "xlmr": 23
+      },
+      "positive_with_digit": {
+        "items": 5,
+        "baseline": 0,
+        "svm": 2,
+        "xlmr": 4
+      },
+      "positive_without_digit": {
+        "items": 11,
+        "baseline": 0,
+        "svm": 0,
+        "xlmr": 5
+      }
+    },
+    "errors": {
+      "items": 65,
+      "path": "results/07_pilot_errors_bih.tsv"
+    },
+    "annotator_agreement": {
+      "columns": [
+        "label_reference",
+        "label_author"
+      ],
+      "items": 124,
+      "positive": {
+        "label_reference": 16,
+        "label_author": 51
+      },
+      "agreed": 87,
+      "both_positive": 15,
+      "both_negative": 72,
+      "only_first_positive": 1,
+      "only_second_positive": 36,
+      "raw_agreement": 0.7016,
+      "cohen_kappa": 0.3128,
+      "final_follows": {
+        "label_reference": 37,
+        "label_author": 0
+      },
+      "disagreements": "results/07_pilot_disagreements_bih.tsv"
+    },
+    "metrics_by_annotation_pass": {
+      "label_reference": {
+        "items": 125,
+        "positive": 16,
+        "svm": {
+          "accuracy": 0.752,
+          "macro_f1": 0.4850498338870432,
+          "f1_positive": 0.11428571428571428,
+          "f1_negative": 0.8558139534883721,
+          "precision_positive": 0.10526315789473684,
+          "recall_positive": 0.125
+        },
+        "xlmr": {
+          "accuracy": 0.624,
+          "macro_f1": 0.5114345114345115,
+          "f1_positive": 0.27692307692307694,
+          "f1_negative": 0.745945945945946,
+          "precision_positive": 0.1836734693877551,
+          "recall_positive": 0.5625
+        }
+      },
+      "label_author": {
+        "items": 124,
+        "positive": 51,
+        "svm": {
+          "accuracy": 0.5,
+          "macro_f1": 0.38298555377207066,
+          "f1_positive": 0.11428571428571428,
+          "f1_negative": 0.651685393258427,
+          "precision_positive": 0.21052631578947367,
+          "recall_positive": 0.0784313725490196
+        },
+        "xlmr": {
+          "accuracy": 0.6129032258064516,
+          "macro_f1": 0.5978378378378378,
+          "f1_positive": 0.52,
+          "f1_negative": 0.6756756756756757,
+          "precision_positive": 0.5306122448979592,
+          "recall_positive": 0.5098039215686274
+        }
+      }
+    }
+  }
+}

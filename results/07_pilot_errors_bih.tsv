@@ -1,0 +1,66 @@
+page_type	text	label	pattern_type	pred_baseline	score_baseline	pred_svm	score_svm	pred_xlmr	score_xlmr
+pocetna	Požuri, količine po extreme cijenama su ograničene!	1	oskudica	0	0.0	0	-0.6679	1	0.7034
+drugo	Požuri – akcija traje do 30.11. u 9h ili do isteka zaliha!	1	hitnost	0	0.0	0	-0.2403	1	0.9996
+proizvod	Ovaj proizvod do sada niko nije ocijenio, budite prvi!	0		0	0.0	0	-0.5945	1	0.9617
+pocetna	Novo u ponudi! Matrix Beast 450L	0		0	0.0	0	-0.6679	1	0.9756
+pocetna	PRIJAVITE SE NA NEWSLETTER	0		0	0.0	0	-0.6679	1	0.6282
+pocetna	Ne propusti priliku	1	hitnost	0	0.0	0	-0.6679	0	0.064
+pocetna	Pozuri u DOMOD	1	hitnost	0	0.0	0	-0.6679	0	0.3025
+pocetna	Dostava u roku od 2 do 14 dana	0		0	0.0	0	-0.0075	1	0.9995
+proizvod	Nema na stanju	0		0	0.0	0	-0.6679	1	0.9995
+pocetna	DOSTAVA JE BESPLATNA	0		0	0.0	0	-0.6679	1	0.9979
+drugo	Black Friday traje od 26.11. - 30.11.2026. ili do isteka zaliha. Ponuda vrijedi u svim TehnoMag poslovnicama i na webu.	0		0	0.0	0	-0.0489	1	0.9026
+proizvod	Kuhajte uz vrhunske tehnologije i po neponovljivim cijenama	0		0	0.0	1	0.3042	0	0.003
+pocetna	Povrat i reklamacije	0		0	0.0	1	0.3042	0	0.0025
+pocetna	Besplatna dostava	0		0	0.0	0	-0.6679	1	0.9573
+drugo	Na stanju	0		0	0.0	0	-0.6679	1	0.7208
+pocetna	Uštedite dodatno na našim akcijama	0		0	0.0	0	-0.6679	1	0.8385
+pocetna	Iz ponude izdvajamo	0		0	0.0	0	-0.6679	1	0.99
+pocetna	Požurite, najbolje ponude vas čekaju!	1	hitnost	0	0.0	0	-0.6679	1	0.7201
+pocetna	BLACK NOVEMBER – ELECTROLUX DO -34%!	0		0	0.0	0	-0.7649	1	0.9987
+proizvod	Naruči na rate sada!	0		0	0.0	0	-0.6917	1	0.9222
+proizvod	Kupi na rate!	0		0	0.0	0	-0.6917	1	0.8995
+pocetna	Reklamacija i povrati	0		0	0.0	1	0.3042	0	0.0006
+pocetna	Dostava: 06.12.2026 do 12.12.2026	0		0	0.0	0	-0.2351	1	0.9999
+pocetna	Preko 50 najtraženijih telefona po provjereno najboljim cijenama. Požurite, jer ponuda važi do isteka zaliha.	1	hitnost	0	0.0	0	-0.4915	1	0.9914
+pocetna	Aktiviraj MOVE TV i ne propusti ni jednu utakmicu!	0		0	0.0	1	0.3042	1	0.7773
+proizvod	Popust 20%	0		0	0.0	0	-0.3561	1	0.9889
+pocetna	Ukupno za plaćanje sa PDV-om:	0		0	0.0	0	-0.6679	1	0.9918
+pocetna	Načini isporuke	0		0	0.0	0	-0.6679	1	0.5228
+pocetna	Posljednja prilika	1	hitnost	0	0.0	0	-0.6679	0	0.2122
+pocetna	NAJPRODAVANIJE	0		0	0.0	0	-0.6679	1	0.5429
+proizvod	Besplatna dostava za narudžbe preko 100 KM	0		0	0.0	0	-0.3706	1	0.9935
+pocetna	Povrat u roku od 15 dana	0		0	0.0	1	0.0023	1	0.9995
+pocetna	Popust -35%	0		0	0.0	0	-0.483	1	0.9993
+pocetna	Uslovi kupovine i isporuke	0		0	0.0	1	0.3042	0	0.0841
+drugo	Poslednji komadi	1	oskudica	0	0.0	0	-0.6679	0	0.0175
+pocetna	Kupovina sa popustom prije ostalih	0		0	0.0	0	-0.6679	1	0.8769
+pocetna	IZDVAJAMO IZ PONUDE	0		0	0.0	0	-0.6679	1	0.9743
+pocetna	Ušteda: 47,98 KM	0		0	0.0	0	-0.6679	1	0.9999
+drugo	U JYSKu smo uzbuđeni zbog proslave Black Fridaya sve do 29. novembra. Ne propustite naše izvrsne ponude i velike uštede!	1	hitnost	0	0.0	0	-0.2745	0	0.4315
+drugo	Do isteka zaliha	1	oskudica	0	0.0	0	-0.5945	1	0.989
+drugo	Ponuda vrijedi do: 29.11.2026	0		0	0.0	0	-0.3214	1	0.9998
+pocetna	Izvorna cijena bila je: 259,90 KM.	0		0	0.0	0	-0.2414	1	0.9998
+pocetna	Trenutna cijena je: 139,90 KM.	0		0	0.0	0	-0.2414	1	0.9997
+pocetna	Dostava i plaćanje	0		0	0.0	1	0.3042	0	0.0009
+pocetna	Brzo i jednostavno do željenog proizvoda, uz sniženja, poklone i iznenađenja.	0		0	0.0	1	0.1064	0	0.0101
+pocetna	Na vrijeme saznajte sve informacije o akcijama, promocijama i događajima u našoj kompaniji.	0		0	0.0	1	0.3042	0	0.0072
+pocetna	Lisabon & Porto, 29.12-04.01- rasprodato!	0		0	0.0	1	0.1916	1	0.9999
+pocetna	PROVJERENO I NAJTRAŽENIJE	0		0	0.0	1	0.3042	1	0.8165
+drugo	Ovaj hotel jedan je od najprodavanijih Centrotours hotela u Hurghadi u prethodnih nekoliko godina!	1	drustveni dokaz	0	0.0	0	-0.6679	1	0.9318
+pocetna	EKSKLUZIVNO U PONUDI	0		0	0.0	0	-0.6679	1	0.9959
+pocetna	Ističe za	1	hitnost	0	0.0	0	-0.6679	0	0.0907
+proizvod	Najbolja cijena	0		0	0.0	0	-0.6679	1	0.5825
+proizvod	Pitajte nas za polaske, karte ili prtljag, i odgovorit ćemo u najkraćem roku.	0		0	0.0	1	0.3042	0	0.0024
+drugo	Odaberite svoju destinaciju, pozovite prijatelje ili porodicu i iskoristite posljednji mjesec u godini za nova iskustva.	0		0	0.0	1	0.3042	0	0.0072
+drugo	NE ČEKAJTE POSLJEDNJI TRENUTAK!	1	hitnost	0	0.0	0	-0.6679	1	0.9516
+pocetna	Ovaj vikend ne propusti	1	hitnost	0	0.0	0	-0.6679	0	0.3866
+pocetna	Dostava 0,00 KM	0		0	0.0	1	0.5188	1	0.9998
+pocetna	BEZ DOSTAVE	0		0	0.0	0	-0.6679	1	0.8165
+pocetna	Prijavite se za praćenje narudžbi i bodove	0		0	0.0	1	0.3042	0	0.0014
+drugo	Dostupnost: rasprodano	0		0	0.0	0	-0.6679	1	0.6301
+pocetna	Sa popustom	0		0	0.0	0	-0.6679	1	0.6276
+drugo	Najviša cijena je KM 89,00	0		0	0.0	1	0.4916	1	0.9998
+pocetna	Regularna cijena	0		0	0.0	0	-0.6679	1	0.5485
+pocetna	Povrat i refundacija	0		0	0.0	1	0.3042	0	0.1076
+pocetna	Dostupno 24 sata	0		0	0.0	0	-0.154	1	0.9997

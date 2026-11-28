@@ -12,3 +12,4 @@ wheels/
 data/
 !data/**/.gitkeep
 models/
+.DS_Store

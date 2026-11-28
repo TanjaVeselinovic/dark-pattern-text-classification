@@ -1,25 +1,25 @@
-page_id	text	label	pred_baseline	score_baseline	pred_svm	score_svm	pred_xlmr	score_xlmr
-79	Long Dress Style Beach Cover Up With Lace Detail Jessica in Metairie, United States	1	0	0.0	0	-0.1118	0	0.0014
-156	Our most recent customers are from New Rochelle, Roseville, and Brooksville	1	0	0.0	0	-0.4874	0	0.2284
-1468	REPLACE-WITH-DYANMIC-HOST-ID	0	0	0.0	0	-0.7696	1	0.9517
-1056	Your first payment will be due on the day of your purchase.*	0	0	0.0	0	-0.6162	1	0.5305
-1056	Take time to pay.	0	0	0.0	0	-0.0119	1	0.5642
-1708	Don't forget the essentials Get up to 2 years of accidental damage coverage with AppleCare+.	1	0	0.0	0	-0.0921	1	0.9635
-300	We guarantee to match a lower online price.	0	0	0.0	0	-0.3108	1	0.9943
-729	₪ ILS	0	0	0.0	0	-0.6679	1	0.9826
-1293	Products are automatically delivered on your schedule. No obligation, modify or cancel your subscription anytime.	0	0	0.0	1	0.1237	1	0.7434
-880	I agree to receive marketing emails from Natural Life and agree to our Privacy Policy and terms of use.	1	0	0.0	0	-0.5896	0	0.0202
-1056	Add your favourites to cart	0	0	0.0	1	0.2132	0	0.0055
-1791	"""We'd love to send you emails with offers and new products from New Balance Athletics, Inc. but if you do not wish to receive these updates, please tick this box."	1	0	0.0	0	-0.0536	1	0.9951
-684	0:44:56	1	0	0.0	0	-0.0553	1	0.9999
-1293	You might also like	0	0	0.0	1	0.1414	0	0.0278
-1741	Would you like to purchase an Extended Protection Plan?	1	0	0.0	0	-0.0191	1	0.9006
-1793	If you click continue below we will be happy to tell you about discounts, money off and new products from Very by e-mail and text, unless you tell us you DO NOT want to hear about them, by ticking here. If you would like to receive offers from carefully selected 3rd parties, please tick here	1	0	0.0	0	-0.3295	1	0.9936
-787	TERMS OF SALE	0	0	0.0	0	-0.6913	1	0.9735
-1771	SUPPORT THE AMERICAN SUPRESSOR ASSOCIATION	1	0	0.0	0	-0.8316	0	0.0008
-300	cm in	0	0	0.0	1	0.7878	1	0.9416
-1509	The World Fair Trade Organization Label guarantees that People Tree follows Fair Trade best practices in our organisation.	0	0	0.0	1	0.0039	0	0.0006
-954	Sorry, this is out of stock. You just missed it.	1	0	0.0	1	0.0075	0	0.0759
-776	Most of our orders are from repeat customers.	0	0	0.0	1	0.0097	0	0.0292
-1469	Out of Stock!	0	0	0.0	0	-0.4098	1	0.803
-1721	Would you like to buy more and save more?	1	0	0.0	0	-0.2682	1	0.9946
+page_id	text	label	category	pred_baseline	score_baseline	pred_svm	score_svm	pred_xlmr	score_xlmr
+79	Long Dress Style Beach Cover Up With Lace Detail Jessica in Metairie, United States	1	Social Proof	0	0.0	0	-0.1118	0	0.0014
+156	Our most recent customers are from New Rochelle, Roseville, and Brooksville	1	Social Proof	0	0.0	0	-0.4874	0	0.2284
+1468	REPLACE-WITH-DYANMIC-HOST-ID	0	Not Dark Pattern	0	0.0	0	-0.7696	1	0.9517
+1056	Your first payment will be due on the day of your purchase.*	0	Not Dark Pattern	0	0.0	0	-0.6162	1	0.5305
+1056	Take time to pay.	0	Not Dark Pattern	0	0.0	0	-0.0119	1	0.5642
+1708	Don't forget the essentials Get up to 2 years of accidental damage coverage with AppleCare+.	1	Misdirection	0	0.0	0	-0.0921	1	0.9635
+300	We guarantee to match a lower online price.	0	Not Dark Pattern	0	0.0	0	-0.3108	1	0.9943
+729	₪ ILS	0	Not Dark Pattern	0	0.0	0	-0.6679	1	0.9826
+1293	Products are automatically delivered on your schedule. No obligation, modify or cancel your subscription anytime.	0	Not Dark Pattern	0	0.0	1	0.1237	1	0.7434
+880	I agree to receive marketing emails from Natural Life and agree to our Privacy Policy and terms of use.	1	Forced Action	0	0.0	0	-0.5896	0	0.0202
+1056	Add your favourites to cart	0	Not Dark Pattern	0	0.0	1	0.2132	0	0.0055
+1791	"""We'd love to send you emails with offers and new products from New Balance Athletics, Inc. but if you do not wish to receive these updates, please tick this box."	1	Misdirection	0	0.0	0	-0.0536	1	0.9951
+684	0:44:56	1	Urgency	0	0.0	0	-0.0553	1	0.9999
+1293	You might also like	0	Not Dark Pattern	0	0.0	1	0.1414	0	0.0278
+1741	Would you like to purchase an Extended Protection Plan?	1	Misdirection	0	0.0	0	-0.0191	1	0.9006
+1793	If you click continue below we will be happy to tell you about discounts, money off and new products from Very by e-mail and text, unless you tell us you DO NOT want to hear about them, by ticking here. If you would like to receive offers from carefully selected 3rd parties, please tick here	1	Misdirection	0	0.0	0	-0.3295	1	0.9936
+787	TERMS OF SALE	0	Not Dark Pattern	0	0.0	0	-0.6913	1	0.9735
+1771	SUPPORT THE AMERICAN SUPRESSOR ASSOCIATION	1	Sneaking	0	0.0	0	-0.8316	0	0.0008
+300	cm in	0	Not Dark Pattern	0	0.0	1	0.7878	1	0.9416
+1509	The World Fair Trade Organization Label guarantees that People Tree follows Fair Trade best practices in our organisation.	0	Not Dark Pattern	0	0.0	1	0.0039	0	0.0006
+954	Sorry, this is out of stock. You just missed it.	1	Scarcity	0	0.0	1	0.0075	0	0.0759
+776	Most of our orders are from repeat customers.	0	Not Dark Pattern	0	0.0	1	0.0097	0	0.0292
+1469	Out of Stock!	0	Not Dark Pattern	0	0.0	0	-0.4098	1	0.803
+1721	Would you like to buy more and save more?	1	Misdirection	0	0.0	0	-0.2682	1	0.9946

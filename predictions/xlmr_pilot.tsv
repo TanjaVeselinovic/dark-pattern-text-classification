@@ -1,7 +1,301 @@
-site	page_type	text	label	pattern_type	pred	score
-primer.rs	proizvod	Još samo 2 komada na stanju!	1	Scarcity	1	0.9998788833618164
-primer.rs	proizvod	Dodaj u korpu	0		0	0.08381319791078568
-primer2.rs	korpa	Nastavi kupovinu	0		0	0.07277253270149231
-primer2.rs	proizvod	Kupilo 25 ljudi danas	1	Social Proof	1	0.9998863935470581
-primer3.rs	korpa	Понуда истиче за 10:00 минута	1	Urgency	1	0.9998617172241211
-primer3.rs	pocetna	O nama	0		0	0.0031102842185646296
+page_type	text	label	pattern_type	pred	score
+pocetna	Black Friday je počeo! Ugrabi do 60% popusta.	0		1	0.8487737774848938
+pocetna	Požuri, ponuda traje još:	1	hitnost	1	0.9937153458595276
+pocetna	Naruči odmah	0		0	0.1281854659318924
+pocetna	Spremi se za novo putovanje uz Portus set kofera. Iskoristi akciju koja važi samo za registrovane Smart članove.	0		0	0.08715428411960602
+pocetna	Sniženja i top ponude samo za tebe	0		1	0.578687846660614
+pocetna	Inspiriši se i kupi odmah po top ceni	0		1	0.5464985370635986
+pocetna	Najbolje ocenjeni proizvodi	0		0	0.012877912260591984
+pocetna	Proizvodi sa TV reklama	0		0	0.005468779243528843
+pocetna	Besplatna dostava	0		1	0.9572597742080688
+proizvod	Dodaj u korpu	0		0	0.08381321281194687
+proizvod	Na stanju	0		1	0.7207701206207275
+proizvod	Izaberite lokaciju za detalje dostave	0		0	0.0056151775643229485
+proizvod	Drugi su birali i ovo	1	drustveni dokaz	1	0.9952566027641296
+proizvod	3 godine produžene garancije	0		1	0.9975469708442688
+pocetna	Hitovi Crnog petka🔥	0		0	0.002861245535314083
+pocetna	Najprodavanije	0		0	0.05445023626089096
+pocetna	Mislimo da bi se tebi ovi proizvodi baš dopali	0		0	0.028166064992547035
+pocetna	Najbolja nedeljna ponuda - Ananasovi Asovi	0		0	0.06653504818677902
+pocetna	Cene ne lažu	0		1	0.8028306365013123
+pocetna	abrzo - 48h isporuka i brže!	0		1	0.9998838901519775
+pocetna	LEGO - Besplatna dostava na paketomatima	0		0	0.4030310809612274
+pocetna	Postani član a+ kluba i ostvari pravo na besplatnu dostavu i druge pogodnosti.	0		0	0.07376737892627716
+pocetna	Lakše vraćanje robe	0		0	0.02749481610953808
+proizvod	Ne propusti zaista najbolju ponudu u godini na Ananasu.	1	hitnost	1	0.6184672713279724
+proizvod	Da te glava ne boli	0		0	0.0844394713640213
+proizvod	Najčešći izbor	1	drustveni dokaz	0	0.0031805101316422224
+proizvod	Zaštita od oštećenja i krađe	0		0	0.0006290319142863154
+proizvod	Ananas. Broj 1 e-trgovac u Srbiji.	0		1	0.9998261332511902
+proizvod	Procenjeno vreme isporuke od 20.11. do 23.11.	0		1	0.999451220035553
+pocetna	Klub -40%	0		1	0.5655638575553894
+pocetna	Rasprodaja -50%	0		1	0.9757180213928223
+pocetna	Kućni aparati tehnike i najmodernija tehnologija za vaš dom!	0		0	0.005145187955349684
+pocetna	NOVO u Emmezeti!	0		0	0.16538852453231812
+pocetna	Cena po artiklu	0		0	0.16244438290596008
+proizvod	Dodajte u korpu	0		1	0.5420868992805481
+proizvod	Akcijska cena i popust će se obračunati u korpi.	0		0	0.4351624846458435
+proizvod	Ako naručite danas očekivani datum isporuke je između 24.11. i 26.11.	0		1	0.9986957907676697
+proizvod	Kupite online i u odabranom centru već sledeći radni dan. Kliknite za više informacija o raspoloživosti i vremenu preuzimanja.	0		0	0.3132968544960022
+proizvod	Kupovinom ovog proizvoda možete ostvariti sledeći broj Klub bodova:	0		1	0.9826104044914246
+proizvod	Proizvod nije montiran	0		0	0.004400639794766903
+pocetna	TRAJNO NISKA CENA	0		1	0.9819153547286987
+pocetna	Pronađite najbolje ponude iz JYSKa	0		0	0.2666686773300171
+pocetna	Najtraženiji proizvodi	0		0	0.026576673611998558
+pocetna	Dostupno za dostavu	0		0	0.1076769307255745
+pocetna	Privremeno nedostupno za dostavu	0		0	0.0016203407431021333
+pocetna	Odlične ponude za vas	0		0	0.17325817048549652
+pocetna	Vaš dom iz snova	0		0	0.006215313449501991
+proizvod	Dostava ili preuzimanje u prodavnici?	0		0	0.49740636348724365
+proizvod	Spremno za preuzimanje u roku od 30 minuta - bez naknade	0		1	0.995396077632904
+proizvod	Ne zaboravite na dodatke	0		0	0.1258314698934555
+proizvod	Neograničen povraćaj	0		0	0.08926919102668762
+proizvod	Bez vremenskog ograničenja - vratite u bilo koju JYSK prodavnicu	0		1	0.9517331123352051
+proizvod	30 dana garancija cene za sve proizvode	0		1	0.9988970756530762
+proizvod	Brza i jednostavna dostava po vašem izboru	0		0	0.0006839396664872766
+pocetna	Rok isporuke 1-2, a maksimalno 5 radnih dana	0		1	0.9998587369918823
+pocetna	Bestseleri	0		0	0.002030649920925498
+pocetna	Pogledaj ponudu svih Waterproof artikala	0		0	0.025733668357133865
+pocetna	Vaša korpa je prazna.	0		0	0.0011612330563366413
+pocetna	Zamene i povrat	0		0	0.004189535044133663
+proizvod	Prvi ocenite ovaj proizvod	0		1	0.7880487442016602
+proizvod	Ušteda: 1.400,00 RSD	0		1	0.9998185038566589
+proizvod	Do 10% povrata poena	0		1	0.9995718598365784
+proizvod	Da biste ostvarili povrat poena, neophodno je da kartica bude vezana za Vaš nalog.	0		1	0.85759037733078
+proizvod	Akcijska cena važi od 19.11.-20.11. do 09:59 i odnosi se isključivo na online kupovinu	0		1	0.9998202919960022
+proizvod	Dostupno samo za online poručivanje	0		0	0.005667820107191801
+proizvod	Upotpuni izgled	0		0	0.02484136074781418
+pocetna	kupovina putem administrativne zabrane do 12 rata.	0		1	0.9998668432235718
+pocetna	KUPI NA 9 RATA	0		1	0.9998816251754761
+pocetna	Otvorite mini korpu, trenutno imate 0 proizvoda u korpi	0		1	0.9997367262840271
+drugo	Popust	0		0	0.0013039042241871357
+drugo	Dostupno boja:	0		0	0.10020855069160461
+proizvod	Obavesti me o sniženju	0		0	0.05395586043596268
+proizvod	ili 1.111,00 RSD na 9 rata koristeći Visa ili MasterCard kartice Banca Intesa	0		1	0.9998575448989868
+proizvod	Izaberi veličinu	0		0	0.09847168624401093
+proizvod	Dodaj u korpu	0		0	0.08381321281194687
+proizvod	Proveri dostupnost u radnjama	0		0	0.17792180180549622
+pocetna	NOVA KOLEKCIJA	0		0	0.06861982494592667
+pocetna	Izaberi željeni broj:	0		0	0.03993199020624161
+pocetna	Dobro došli na Office Shoes Web Shop stranicu	0		0	0.0007925867103040218
+pocetna	Čekamo Vas na 27 lokacija širom Srbije za nezaboravno šoping iskustvo:	0		0	0.11754406243562698
+pocetna	Želimo Vam prijatnu i sigurnu kupovinu!	0		0	0.017352299764752388
+proizvod	Dodaj u korpu ›	0		0	0.07353745400905609
+proizvod	Molimo Vas proverite da li ste odabrali odgovarajuću veličinu	0		0	0.21856695413589478
+proizvod	Cena proizvoda u maloprodajnim objektima može biti drugačija u odnosu na cenu prikazanu na sajtu.	0		0	0.04834941029548645
+proizvod	Isporuka se vrši radnim danima putem Bex kurirske službe	0		0	0.03834514319896698
+proizvod	Rok isporuke je najviše 5-7 radnih dana od momenta potvrde dostupnosti artikla	0		1	0.9873966574668884
+proizvod	Pročitajte na našem sajtu pre nego što izvršite narudžbu.	0		0	0.048948563635349274
+proizvod	KLUB CENA -30%: 10.493,00 RSD	0		1	0.9997941851615906
+proizvod	Dodaj u favorite	0		0	0.00646171486005187
+pocetna	Nemate proizvoda u vašoj korpi za kupovinu.	0		1	0.849017322063446
+pocetna	Odaberite pol za nastavak kupovine	0		0	0.1517493724822998
+pocetna	Istraži jedinstvene patike i selektovane artikle - HUGO i Relja Popović!	0		0	0.03265614062547684
+pocetna	Sezona statement komada se bliži, a F&F ti donosi vodič za topao, odvažni look	0		0	0.0028941077180206776
+pocetna	Kolekcije vodećih brendova iz sveta mode	0		0	0.0006932542310096323
+pocetna	Najprodavanije	0		0	0.05445023626089096
+pocetna	Naš izbor	0		0	0.006652245298027992
+proizvod	Dodajte u korpu	0		1	0.5420868992805481
+proizvod	Pronađi u prodavnici	0		1	0.6063574552536011
+proizvod	Raspoloživo	0		0	0.0036501188296824694
+proizvod	Povezani proizvodi	0		0	0.008522231131792068
+pocetna	Garantovana isporuka za 24 sata na paketomatima širom Srbije	0		1	0.9874668717384338
+pocetna	Ugrabi 2.000 RSD popusta za online kupovinu!	0		1	0.9992800354957581
+pocetna	Najprodavanije	0		0	0.05445023626089096
+pocetna	Top artikal	0		0	0.0011949798790737987
+pocetna	3+2 godine komercijalne garancije uz registraciju	0		1	0.9997853636741638
+pocetna	Nisi siguran koja klima ti treba? Izračunaj koja je idealna klima za tebe.	0		0	0.027316851541399956
+pocetna	Najmoćnije next gen konzole!	0		0	0.00694245332852006
+proizvod	Ponuda ističe za	1	hitnost	1	0.9942684173583984
+proizvod	Na stanju	0		1	0.7207701206207275
+proizvod	Ušteda: 6.000,00 RSD	0		1	0.999765932559967
+proizvod	Najniža cena u proteklih 30 dana 69.999,00 RSD	0		1	0.9998903274536133
+proizvod	Besplatno rezerviši proizvod u prodavnici	0		1	0.6220946311950684
+proizvod	Prioritetna isporuka	0		0	0.23363666236400604
+proizvod	Mogućnost produžene garancije ili osiguranje određenih uređaja od štete i krađe	0		1	0.7304702997207642
+pocetna	CRNI PETAK U TEHNOMANIJI	0		1	0.9846634864807129
+pocetna	Vaša korpa je prazna. Pogledajte proizvode na akciji i naručite već danas.	0		0	0.0858352929353714
+pocetna	Preporučujemo za Vas!	0		0	0.12790058553218842
+pocetna	Izloženo u radnji	0		1	0.989406168460846
+pocetna	Naručite sada i uživajte u brzoj isporuci do vrata. Vaše je samo da sačekate paket na dogovorenoj adresi.	0		0	0.06141633167862892
+pocetna	14 dana pravo povrata	0		1	0.9996108412742615
+pocetna	Vraćanje robe nikad nije bilo lakše. Pružamo Vam prava na reklamaciju, zamenu i povraćaj novca.	0		0	0.03531750291585922
+pocetna	Kreirajte nalog i istražite online kupovinu s posebnim beneficijama! Budite prvi informisani o promocijama i akcijama.	0		0	0.14538078010082245
+proizvod	Budi prvi koji će napisati recenziju	0		0	0.09914212673902512
+proizvod	Najniža web cena u prethodnih 30 dana	0		1	0.9997771382331848
+proizvod	Ušteda u odnosu na redovnu MP cenu	0		1	0.9988529682159424
+proizvod	Kupi odmah	0		0	0.41937074065208435
+proizvod	Web kredit opcija na 24 rate, već od 417 RSD mesečno.	0		1	0.9997603297233582
+proizvod	Dostupno odmah	0		0	0.01339244656264782
+pocetna	Ista cena na rate	0		1	0.9979636669158936
+pocetna	NAŠ IZBOR	0		0	0.16767708957195282
+pocetna	CRNI PETAK	0		0	0.01631203293800354
+pocetna	Cena za online	0		0	0.28141719102859497
+pocetna	TOP ponuda - Za gejmere	0		0	0.21328820288181305
+pocetna	Saznaj pre svih. Prijavi se sada.	0		0	0.03561614826321602
+pocetna	Ekskluzivne ponude, popusti i najnovije akcije direktno u tvoj inbox.	0		0	0.010903310030698776
+proizvod	Besplatna isporuka	0		1	0.5759308338165283
+proizvod	0 % kamate do 02.12.	0		1	0.9998735189437866
+proizvod	do 12 rata bez kamate	0		1	0.9998657703399658
+proizvod	Na lageru	0		0	0.027049308642745018
+proizvod	Poruči i preuzmi u : TC Delta City, TC Rajićeva	0		0	0.4374843239784241
+proizvod	Šaljemo u roku od 24h	0		1	0.9997504353523254
+pocetna	Još malo pa nestalo! Outlet artikli sniženi do 50%	1	oskudica	1	0.9997068047523499
+pocetna	Kupi odmah	0		0	0.41937074065208435
+pocetna	Povrat unutar 14 dana	0		1	0.999751627445221
+pocetna	Ne propusti aktuelne promocije	1	hitnost	0	0.48844194412231445
+pocetna	“Stvarno profesionalno u svakom smislu. U budućnosti ću samo kod vas kupovati”	0		0	0.16173700988292694
+drugo	Najtrazenije	0		0	0.015093148685991764
+drugo	VIP cena: 76.990 RSD	0		1	0.9998142123222351
+proizvod	Zatražite cenu koja Vam je odgovarajuća. Potrudićemo se da Vam ODMAH damo najbolju ponudu.	0		0	0.0724240094423294
+proizvod	Ne odgovara Vam cena ?	0		1	0.7561156153678894
+proizvod	Na stanju	0		1	0.7207701206207275
+proizvod	Standardna dostava se očekuje u roku od 2 - 5 radnih dana	0		1	0.9981197714805603
+proizvod	Troskovi dostave 490 RSD	0		1	0.9997993111610413
+proizvod	Pomoć u kući sa 88% popusta	0		1	0.9742753505706787
+drugo	Imamo još samo 1 po ovoj ceni	1	oskudica	1	0.9998793601989746
+drugo	Prvobitna cena: RSD 20.701. Trenutna cena: RSD 14.491.	0		1	0.9998533725738525
+drugo	Ograničena Ponuda - Dvokrevetna Soba sa Bračnim Krevetom	1	hitnost	0	0.05972326546907425
+proizvod	Rezervišite odmah	0		0	0.3763296604156494
+proizvod	Uštedite odmah u ovom Genius objektu – samo se ulogujte ili se besplatno pridružite	0		0	0.2829868495464325
+proizvod	Imamo još 1	1	oskudica	1	0.9997827410697937
+proizvod	Ponuda partnera	0		0	0.05471872538328171
+proizvod	Ne može se kombinovati sa drugim ponudama	0		0	0.04920216649770737
+proizvod	Genius popusti u ovom objektu zavise od datuma rezervisanja, datuma boravka i drugih dostupnih ponuda.	0		1	0.7961225509643555
+proizvod	Besplatno otkazivanje	0		0	0.060436755418777466
+pocetna	Izdvajamo iz ponude najprodavanije porodične hotele u kojima dvoje dece boravi besplatno.	0		1	0.975038468837738
+pocetna	Gratis smeštaj za dvoje dece do 12 godina	0		1	0.9977385997772217
+pocetna	Izdvojili smo za vas pažljivo odabrane hotele na atraktivnim destinacijama koje pružaju savršen odmor tokom cele godine.	0		0	0.007590742316097021
+pocetna	Top ponuda	0		0	0.07876225560903549
+pocetna	PREPORUČUJEMO	0		0	0.06865418702363968
+pocetna	PREPORUKA ZA MLADE I PAROVE	0		1	0.5190654993057251
+pocetna	EKSKLUZIVNO U KONTIKIJU	0		1	0.9965865612030029
+pocetna	NOVO U PONUDI	0		0	0.05932711809873581
+pocetna	Zimska čarolija na najlepšim planinama – uživajte u skijanju, snegu i savršenom zimskom odmoru!	0		0	0.00352089642547071
+pocetna	Birajte termin i dužinu boravka prema svojim željama. Prikazane cene su primeri i zavise od odabranog termina i trajanja putovanja.	0		0	0.014271828345954418
+proizvod	BESPLATAN SMEŠTAJ ZA DVOJE DECE U HOTELU	0		1	0.9997599720954895
+proizvod	Odgovara vašim kriterijumima	0		0	0.03603208437561989
+proizvod	Sve informacije na sajtu su informativnog karaktera. U cilju potpune pouzdanosti molimo vas da informacije proverite direktno u agenciji.	0		0	0.0051844073459506035
+pocetna	GARANTOVANA	0		0	0.05880061537027359
+pocetna	BEZ DOPLATE	0		1	0.8716228604316711
+pocetna	ODLICNO LOCIRAN HOTEL	0		1	0.9071326851844788
+pocetna	GARANTOVAN POLAZAK	0		1	0.9877983927726746
+pocetna	IZUZETNO ZANIMLJIVI IZLETI	0		1	0.9362217783927917
+pocetna	AKTUELNE LAST MINUTE PONUDE (2)	0		1	0.9998586177825928
+pocetna	Ponuda nedelje	0		0	0.04604879394173622
+pocetna	First Minute popusti + dvoje dece GRATIS	0		1	0.998855471611023
+pocetna	Dodatnih 7% popusta	0		1	0.9955636262893677
+pocetna	poklanjamo vam jedan ulazak u Wellness Orhidelia	0		1	0.7895783185958862
+pocetna	Paket 1=2	0		1	0.9998064637184143
+proizvod	PRTLJAG BEZ DOPLATE	0		1	0.9947147965431213
+proizvod	Uslovi otkazivanja	0		0	0.012400451116263866
+proizvod	Rezerviši	0		0	0.01027999073266983
+proizvod	Prijavi se na newsletter već danas	0		0	0.0136491060256958
+pocetna	Rim Last Minute već od 279€!	0		1	0.9996836185455322
+pocetna	Jesen i zima u toplom moru!	0		0	0.003158400533720851
+pocetna	POPUSTI URAČUNATI U CENU VAŽE DO 20.11.2026.	0		1	0.9998767375946045
+pocetna	EKSKLUZIVNO U TRAVELLANDU	0		1	0.8353986740112305
+pocetna	GRATIS ALL INCLUSIVE!	0		1	0.9392476081848145
+pocetna	Metropole bus ili avio najbolja ponuda!	0		1	0.5812509655952454
+proizvod	PONUDA VAŽI DO 20.11.2026.	0		1	0.999862551689148
+proizvod	Rezervišite svoje putovanje	0		0	0.32961195707321167
+proizvod	Izaberite polazak iz kalendara i svoju sobu.	0		0	0.009623189456760883
+proizvod	PRIJAVA ZA FAKULTATIVNE IZLETE VATIKAN I KOLOSEUM OBAVEZNO PRILIKOM UPLATE ARANŽMANA !!!	0		1	0.9995322227478027
+proizvod	-Tačno ime hotela znaće se najkasnije 2 dana pre puta o čemu će putnici biti blagovremeno obavešteni.	0		1	0.7244256734848022
+proizvod	Naknada avio kompanije za decu od 0-2 god u iznosu 79 eur	0		1	0.999843955039978
+pocetna	PREPORUKA	0		0	0.44489914178848267
+pocetna	K-POP FOREVER!	0		0	0.0016425958601757884
+pocetna	Kupite ulaznice na ovlašćenom prodajnom mestu u vašoj blizini.	0		0	0.0949077159166336
+pocetna	Pošalji ulaznice lako	0		0	0.0626160204410553
+pocetna	Kupljene ulaznice možete poslati bilo kom registovanom korisniku na Tickets.rs	0		0	0.03181159123778343
+pocetna	©2026 Tickets.rs Sva prava zadržana. Ulazak u ovo područje i napredovanje znači da ste prihvatili naše Uslove korišćenja i Politiku privatnosti	0		0	0.002614555647596717
+pocetna	Više datuma	0		0	0.024538064375519753
+proizvod	Ulaznice od 4.400,00 RSD	0		1	0.9997228980064392
+proizvod	Rasprodat	0		0	0.0019043928477913141
+proizvod	IZ ISTE KATEGORIJE	0		0	0.2203352451324463
+proizvod	Ovaj sajt koristi web kolačiće u cilju pružanja najbojeg doživljaja za svoje korisnike.	0		0	0.0008546964963898063
+proizvod	Marketing/oglašavanje	0		0	0.001905951532535255
+proizvod	Prihvatam	0		0	0.0036400500684976578
+proizvod	najnovije prvo	0		0	0.011159366928040981
+pocetna	Istraži ekskluzivne popuste	0		0	0.4560157358646393
+pocetna	Ograničena ponuda	1	hitnost	1	0.9275131821632385
+pocetna	Najbrža dostava	0		0	0.408227801322937
+pocetna	Najbolje prodavnice u gradu!	0		0	0.24956992268562317
+pocetna	3x Monster = 0 RSD dostava	0		1	0.9998782873153687
+pocetna	Iste cene kao u prodavnici!	0		1	0.8937464952468872
+pocetna	Najbolje ocenjen	1	drustveni dokaz	0	0.017657238990068436
+pocetna	Istaknuto na Woltu	0		0	0.19153018295764923
+pocetna	Sponzorisano	0		0	0.0014292063424363732
+pocetna	Najukusniji srpski roštilj samo na klik od Vas	0		0	0.1345546841621399
+proizvod	Minimalna porudžbina 500,00 RSD	0		1	0.9998030066490173
+proizvod	Najčešće se poručuju	0		0	0.04055875167250633
+proizvod	Ponude i pogodnosti	0		0	0.05664858594536781
+proizvod	0 RSD naknada za dostavu	0		1	0.9997918009757996
+pocetna	Dostava hrane i još mnogo toga	0		0	0.00822698138654232
+pocetna	Supermarketi, radnje, apoteke, sve!	0		0	0.008404158987104893
+pocetna	Munjevitom brzinom! Naruči ili pošalji bilo šta u svom gradu i stiže ti za tili čas	0		0	0.4226314127445221
+pocetna	Naruči bilo šta i prati svoju narudžbinu u realnom vremenu u aplikaciji Glovo.	0		0	0.02273344248533249
+pocetna	Unesi adresu da saznaš	0		0	0.15719139575958252
+drugo	Uštedi 200,00 RSD na svakoj narudžbini uz Prime	0		1	0.998885452747345
+drugo	Toliko prosečan Prime član uštedi na naknadama za dostavu	0		1	0.9997939467430115
+drugo	Isprobaj po ceni od 399,00 RSD mesečno. Otkaži bilo kada.	0		1	0.9993261098861694
+drugo	Pretplati se	0		1	0.6173032522201538
+drugo	Neograničene besplatne dostave	0		1	0.8315282464027405
+drugo	Ekskluzivne promocije	0		0	0.3292897641658783
+drugo	Kako da otkažem pretplatu?	0		0	0.3749246895313263
+drugo	Počni da štediš već danas uz Prime	0		0	0.3362460434436798
+pocetna	Novi iPhone Duo je stigao!	0		0	0.0029161437414586544
+pocetna	Black Friday – specijalna ponuda!	0		0	0.40677207708358765
+pocetna	Očekuju te konzole, igre, televizori, pametni satovi, slušalice i još mnogo toga po sniženim cenama! Požuri, ponuda traje do 30. novembra.	1	hitnost	1	0.9162808656692505
+pocetna	Uhvati 5ica MobNet XXL po super ceni	0		1	0.9994613528251648
+pocetna	Ekskluzivno za 5ica postpejd korisnike - 5ica MobNet XXL po ceni od samo 2.699 RSD/mes, uz eRačun. Promocija traje do 30. novembra.	0		1	0.9998652935028076
+pocetna	Iskoristi mts dijamante, licitiraj i osvoji nagrade svakog meseca. Preuzmi AdBaloo aplikaciju i učestvuj u preko 200 aukcija dnevno!	0		0	0.29852601885795593
+pocetna	Najprodavaniji	0		0	0.05718708410859108
+pocetna	Najbolja ponuda uz reciklažu i na rate	0		0	0.4060111939907074
+pocetna	Sve na jednom mestu! Pronađi najbolju ponudu za sebe.	0		0	0.0714016854763031
+proizvod	besplatna i brza dostava	0		0	0.005109427496790886
+proizvod	Recikliraj i uštedi do 10.000 RSD	0		1	0.9985674619674683
+proizvod	Uz odabranu ugovornu obavezu i eRačun.	0		0	0.2233111411333084
+proizvod	Najbolja ponuda	0		0	0.3249213695526123
+proizvod	Ukupno mesečno	0		1	0.9427493214607239
+drugo	Vremenski ograničena ponuda	1	hitnost	1	0.7037026882171631
+drugo	Gostima omiljeno	1	drustveni dokaz	0	0.013876196928322315
+drugo	Najuspešniji među gostima omiljenim	1	drustveni dokaz	0	0.09561958909034729
+proizvod	Jedan od najvoljenijih domova na Airbnb-u, po mišljenju gostiju	1	drustveni dokaz	0	0.0359487347304821
+pocetna	Upravo prodato, ima još	1	drustveni dokaz	1	0.9997567534446716
+pocetna	Upravo prodato	1	drustveni dokaz	1	0.7059076428413391
+pocetna	Najprodavaniji proizvod	1	drustveni dokaz	0	0.09330309182405472
+pocetna	prodato 19 hiljada+	1	drustveni dokaz	1	0.9998502731323242
+pocetna	Najprodavaniji proizvod u Maske i zaštita lica	1	drustveni dokaz	0	0.01616714894771576
+drugo	Prijavi se na naš newsletter , ne propusti naše najveće popuste i akcije.	1	hitnost	0	0.04318308085203171
+pocetna	Rim Last Minute već od 249€!	0		1	0.9990888833999634
+pocetna	Malta Last Minute!	0		1	0.6993266344070435
+pocetna	HIT CENE za polaske 22.11. 3 noći 279€! 25.11. na 4 noći 349€!	0		1	0.9998793601989746
+pocetna	Kupi odmah >>	0		0	0.3058498501777649
+proizvod	U ovoj veličini dostupno je još samo 2 komada	1	oskudica	1	0.9998644590377808
+pocetna	OSTALO JOŠ 1 MESTO NA LETU	1	oskudica	1	0.9998857975006104
+pocetna	Poslednja mesta	1	oskudica	0	0.0044767241925001144
+pocetna	Najniža cena po osobi među budućim polascima, sa uračunatim popustom. Svaka destinacija ima svoj rok, posle njega popust sam nestaje.	1	hitnost	1	0.9846969842910767
+drugo	NAJPRODAVANIJI U BIG BLUE!	0		1	0.9832015633583069
+proizvod	Poslednji komadi	1	oskudica	0	0.017487628385424614
+drugo	Ne propustite sledeće Lesnina akcije!	1	hitnost	0	0.08815915882587433
+proizvod	Ne propustite više nijednu ponudu!	1	hitnost	1	0.935560405254364
+pocetna	Poslednja šansa	1	hitnost	0	0.4428354799747467
+pocetna	Najprodavaniji proizvod	1	drustveni dokaz	0	0.09330309182405472
+pocetna	Najniže cene. Poslednji komadi.	1	oskudica	1	0.767924964427948
+proizvod	Akcija traje još	1	hitnost	0	0.42164382338523865
+pocetna	Ne propusti najbolju ponudu	1	hitnost	1	0.7600907683372498
+drugo	Ne propustite Crnu nedelju na SuperAlati.rs – pogledajte kompletnu ponudu i iskoristite akcijske cene!	1	hitnost	0	0.3372226059436798
+proizvod	Ponuda ističe za:	1	hitnost	1	0.9838569164276123
+proizvod	Ponuda ističe za:	1	hitnost	1	0.9838569164276123
+pocetna	DO ISTEKA ZALIHA	1	oskudica	1	0.999653697013855
+proizvod	Ponuda ističe za:	1	hitnost	1	0.9838569164276123
+proizvod	AKCIJA DO ISTEKA ZALIHA.	1	oskudica	1	0.9992102384567261
+drugo	Ugrabite limitirane količine proizvoda dok traju zalihe.	1	oskudica	1	0.9898778796195984
+drugo	Ne propustite priliku da kupujete pametno – najtraženiji proizvodi sada su sniženi 50%!	1	hitnost	1	0.9568566083908081
+drugo	Ne propustite sjajnu priliku – akcija traje 30. 11. 2026.	1	hitnost	1	0.9997803568840027
+drugo	Ne propustite najbolje modele za celu porodicu po cenama koje ste čekali cele godine.	1	hitnost	0	0.0953279659152031
+pocetna	Poslednji komadi	0		0	0.017487628385424614
+pocetna	WIN WINTER MAGIC - SAMO DANAS -10% POPUSTA UZ PROMO KOD	1	hitnost	1	0.9979478716850281
+pocetna	Ne propustite online pogodnosti!	1	hitnost	1	0.6163039803504944
+drugo	Ističe za 1 dan	1	hitnost	1	0.9998822212219238
