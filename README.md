@@ -137,4 +137,4 @@ A fixed seed reproduces a single run; it does not make that run representative, 
 
 ## Author
 
-Tanja Veselinović. The dataset remains under the license of its original authors.
+Tanja Veselinović. The code is released under the MIT License (see `LICENSE`). The dataset remains under the license of its original authors.
